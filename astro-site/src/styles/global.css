@@ -348,7 +348,7 @@ p { margin: 0 0 1.1em; text-wrap: pretty; }
 }
 
 /* ---------- images: fill their frame at their real size -------------------- */
-/* An image defines its own height, so its frame grows to it — no cropping,
+/* An image defines its own height, so its frame grows to it: no cropping,
    no letterboxing. Frames WITHOUT an image keep their placeholder ratio via
    `:not(:has(> img))` in the page that owns them. */
 .frame > img,
@@ -388,7 +388,7 @@ a img:not(#lightbox-img) { cursor: pointer; } /* card images navigate, they don'
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
   cursor: zoom-in;
 }
-/* 1:1 mode — native pixels, scrollable from the top-left */
+/* 1:1 mode: native pixels, scrollable from the top-left */
 .lightbox.actual img { max-width: none; max-height: none; margin: auto; }
 .lightbox-hint {
   position: fixed;

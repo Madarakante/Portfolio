@@ -13,7 +13,7 @@ const {
   description = DESCRIPTION,
   image = "/images/hero-3d.png",
   active = "",
-  // "article" for blog posts — sets og:type, article:published_time and a
+  // "article" for blog posts, sets og:type, article:published_time and a
   // BlogPosting JSON-LD block. Everything else stays "website".
   type = "website",
   date,
@@ -33,7 +33,7 @@ function parseDate(value) {
   return new Date(Date.UTC(Number(m[3]), month, Number(m[1])));
 }
 
-// Canonical/OG URLs come from `site` in astro.config.mjs — one place to change the domain.
+// Canonical/OG URLs come from `site` in astro.config.mjs, one place to change the domain.
 const site = Astro.site ?? new URL("https://anthonycodes.tech");
 const canonicalURL = new URL(Astro.url.pathname, site).href;
 const imageURL = image.startsWith("http") ? image : new URL(image, site).href;
@@ -121,7 +121,7 @@ const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@graph": grap
     <script>
       // Site-wide image zoom: click any image to open it, click the image again
       // for 100% pixels, click the backdrop (or Esc) to close. Images inside a
-      // link (cards, thumbnails) are excluded — clicking them follows the link.
+      // link (cards, thumbnails) are excluded, so clicking them follows the link.
       const lightbox = document.getElementById("lightbox");
       const lightboxImg = document.getElementById("lightbox-img") as HTMLImageElement;
 

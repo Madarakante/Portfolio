@@ -34,7 +34,7 @@ export const projects = [
     num: "16",
     year: "2026",
     title: "LUMIYA DC Enclosure",
-    blurb: "A round FreeCAD case for the LUMIYA DC board — a domed lid over a shallow tray, with the PCB and its components modelled inside to check the fit. The lid is left semi-transparent instead of an exploded view.",
+    blurb: "A round FreeCAD case for the LUMIYA DC board: a domed lid over a shallow tray, with the PCB and its components modelled inside to check the fit. The lid is left semi-transparent instead of an exploded view.",
     label: "FreeCAD: round enclosure for the LUMIYA DC board",
     image: "/images/lumi-ya-dc-case-iso.png",
     featured: false,

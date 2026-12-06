@@ -1,4 +1,4 @@
-// RSS feed for the blog — served at /rss.xml.
+// RSS feed for the blog, served at /rss.xml.
 // Posts are the Markdown pages in src/pages/blog/*.md; `order` (higher = newer)
 // is the same field the index uses for sorting.
 import rss from '@astrojs/rss';
